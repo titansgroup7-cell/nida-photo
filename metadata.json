@@ -1,0 +1,6 @@
+{
+  "name": "NIDA Profile Automation Bot",
+  "description": "Automated web portal login, Update Profile navigation, NIDA submission, and live execution reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
